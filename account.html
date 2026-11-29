@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Account – BHARAT</title>
+<meta name="description" content="Sign in to BHARAT to pick up where you left off.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="nav"><a class="brand" href="index.html">BHARAT</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="explore.html">Explore</a><a href="map.html">Map</a><a href="account.html">Account</a></nav>
+</header>
+<main class="wrap">
+  <h1>Your account</h1>
+
+  <div id="forms" class="auth-grid">
+    <section>
+      <h2>Sign in</h2>
+      <form id="login-form" class="form-grid">
+        <div class="wide"><label for="l-email">Email</label><input id="l-email" type="email" autocomplete="username" required></div>
+        <div class="wide"><label for="l-password">Password</label><input id="l-password" type="password" autocomplete="current-password" required></div>
+        <div class="wide"><button class="btn" type="submit">Sign in</button> <button id="reset" class="btn alt" type="button">Forgot password?</button></div>
+      </form>
+      <p id="login-msg" role="status" aria-live="polite"></p>
+    </section>
+    <section>
+      <h2>Create an account</h2>
+      <form id="signup-form" class="form-grid">
+        <div class="wide"><label for="s-email">Email</label><input id="s-email" type="email" autocomplete="username" required></div>
+        <div class="wide"><label for="s-password">Password (at least 8 characters)</label><input id="s-password" type="password" autocomplete="new-password" required minlength="8"></div>
+        <div class="wide"><label for="s-password2">Repeat password</label><input id="s-password2" type="password" autocomplete="new-password" required></div>
+        <div class="wide"><label><input id="s-consent" type="checkbox"> I agree that BHARAT saves my last 10 searches and last 10 viewed places to my account, so they can be shown the next time I visit.</label></div>
+        <div class="wide"><button class="btn" type="submit">Create account</button></div>
+      </form>
+      <p class="small">Nothing is saved if you are not signed in. You can clear your history or delete your account at any time.</p>
+      <p id="signup-msg" role="status" aria-live="polite"></p>
+    </section>
+  </div>
+
+  <section id="account" hidden>
+    <p>Signed in as <strong id="who"></strong>
+       <button id="signout" class="btn alt" type="button">Sign out</button></p>
+    <div id="history"></div>
+    <p><button id="delete" class="btn danger" type="button">Delete my account</button></p>
+    <p id="acct-msg" role="status" aria-live="polite"></p>
+  </section>
+</main>
+<footer>© BHARAT Heritage Portal</footer>
+<script type="module" src="js/account.js"></script>
+</body>
+</html>

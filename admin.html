@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin – BHARAT</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="nav"><a class="brand" href="index.html">BHARAT</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="explore.html">Explore</a><a href="map.html">Map</a></nav>
+</header>
+<main class="wrap">
+  <h1>Administration</h1>
+
+  <section id="login">
+    <p>Sign in with an authorized administrator account. There is no public registration.</p>
+    <form id="login-form" class="form-grid">
+      <div><label for="email">Email</label><input id="email" type="email" autocomplete="username" required></div>
+      <div><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required></div>
+      <div><button class="btn" type="submit">Sign in</button></div>
+    </form>
+    <p id="login-msg" class="error" role="alert"></p>
+  </section>
+
+  <section id="dash" hidden>
+    <p>Signed in as <strong id="who"></strong> <button id="signout" class="btn alt" type="button">Sign out</button></p>
+    <p id="msg" role="status" aria-live="polite" hidden></p>
+
+    <div id="list-view">
+      <div class="filters">
+        <div><label for="q">Search records</label><input id="q" type="search" placeholder="Title, state or district"></div>
+        <div><label>&nbsp;</label><button id="add" class="btn" type="button">Add destination</button></div>
+      </div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Title</th><th>State</th><th>District</th><th>Status</th><th>Actions</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+    </div>
+
+    <form id="form" class="form-grid" hidden>
+      <h2 id="form-title">Add destination</h2>
+      <div><label for="f-title">Title *</label><input id="f-title" required maxlength="120"></div>
+      <div><label for="f-slug">Slug (becomes the record ID) *</label><input id="f-slug" required pattern="[a-z0-9]+(-[a-z0-9]+)*" title="Lowercase letters, numbers and hyphens only"></div>
+      <div><label for="f-state">State or territory *</label><select id="f-state" required></select></div>
+      <div><label for="f-district">District *</label><input id="f-district" required maxlength="80"></div>
+      <div><label for="f-lat">Latitude *</label><input id="f-lat" type="number" step="any" min="-90" max="90" required></div>
+      <div><label for="f-lng">Longitude *</label><input id="f-lng" type="number" step="any" min="-180" max="180" required></div>
+      <div><label for="f-period">Historical period</label><input id="f-period" maxlength="120"></div>
+      <div class="wide"><label for="f-description">Short description *</label><textarea id="f-description" rows="2" required maxlength="400"></textarea></div>
+      <div class="wide"><label for="f-history">Historical background</label><textarea id="f-history" rows="4"></textarea></div>
+      <div class="wide"><label for="f-culture">Cultural significance</label><textarea id="f-culture" rows="3"></textarea></div>
+      <div class="wide"><label for="f-arch">Architecture</label><textarea id="f-arch" rows="3"></textarea></div>
+      <div class="wide"><label for="f-visit">Visiting information (only if verified)</label><textarea id="f-visit" rows="2"></textarea></div>
+      <div class="wide"><label for="f-sources">Sources (one per line)</label><textarea id="f-sources" rows="3"></textarea></div>
+      <fieldset class="wide"><legend>Categories</legend><div id="f-cats"></div></fieldset>
+      <div class="wide"><label><input id="f-published" type="checkbox"> Published (visible to the public)</label></div>
+      <div class="wide"><label><input id="f-verify" type="checkbox"> Needs verification (shows a notice on the page)</label></div>
+      <div class="wide"><button class="btn" type="submit">Save</button> <button id="cancel" class="btn alt" type="button">Cancel</button></div>
+    </form>
+  </section>
+</main>
+<footer>© BHARAT Heritage Portal</footer>
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>

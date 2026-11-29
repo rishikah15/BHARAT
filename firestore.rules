@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() { return request.auth != null && request.auth.token.admin == true; }
+
+    match /heritage/{id} {
+      allow read: if resource.data.isPublished == true || isAdmin();
+      allow create, update, delete: if isAdmin();
+    }
+
+    // A signed-in person can read and write only their own history, and only these fields.
+    match /users/{uid} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['recentSearches', 'recentViews', 'historyConsent', 'updatedAt'])
+        && (!('recentSearches' in request.resource.data) || (request.resource.data.recentSearches is list && request.resource.data.recentSearches.size() <= 10))
+        && (!('recentViews' in request.resource.data) || (request.resource.data.recentViews is list && request.resource.data.recentViews.size() <= 10));
+    }
+
+    match /{coll}/{id} {
+      allow read: if coll in ['states','districts','categories','festivals'];
+      allow write: if coll in ['states','districts','categories','festivals'] && isAdmin();
+    }
+    match /savedPlaces/{id} {
+      allow read, write: if request.auth != null && request.auth.uid == resource.data.userId;
+      allow create: if request.auth != null && request.auth.uid == request.resource.data.userId;
+    }
+  }
+}

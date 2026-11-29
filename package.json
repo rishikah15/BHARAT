@@ -1,0 +1,11 @@
+{
+  "name": "bharat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npx serve .",
+    "import": "node scripts/import.js data/sample-heritage.json"
+  },
+  "dependencies": { "firebase-admin": "^12.0.0" }
+}

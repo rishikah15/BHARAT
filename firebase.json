@@ -1,0 +1,21 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "serviceAccountKey.json",
+      "**/serviceAccountKey*.json",
+      "scripts/**",
+      "data/**",
+      "*.rules",
+      "firestore.indexes.json",
+      "package.json",
+      "package-lock.json",
+      "README.md",
+      "serve.json",
+      ".env*"
+    ]
+  }
+}

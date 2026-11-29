@@ -1,0 +1,445 @@
+[
+  {
+    "id": "taj-mahal",
+    "title": "Taj Mahal",
+    "slug": "taj-mahal",
+    "description": "White marble mausoleum on the southern bank of the Yamuna river in Agra, a UNESCO World Heritage Site since 1983.",
+    "history": "The Mughal emperor Shah Jahan commissioned the Taj Mahal in memory of his favourite wife, Mumtaz Mahal. UNESCO dates its construction to 1631-1648, while other sources place the completion of the wider complex around 1653. Thousands of artisans worked under a board of architects led by the court architect Ustad Ahmad Lahauri.",
+    "culturalSignificance": "UNESCO inscribed the Taj Mahal in 1983, describing it as the jewel of Muslim art in India and one of the universally admired masterpieces of world heritage.",
+    "architecture": "A symmetrical garden complex centred on a white marble mausoleum with a soaring central dome about 73 metres high, decorated with Islamic sculpture and inscriptions in marble.",
+    "stateId": "Uttar Pradesh",
+    "districtId": "Agra",
+    "categoryIds": [
+      "architecture-monuments"
+    ],
+    "coordinates": {
+      "latitude": 27.17417,
+      "longitude": 78.04222
+    },
+    "historicalPeriod": "Mughal (17th century)",
+    "images": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal%2C_Agra%2C_India.jpg?width=1000",
+        "caption": "The Taj Mahal, Agra, seen from the south",
+        "credit": "Yann Forget / Wikimedia Commons",
+        "license": "CC BY-SA",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India.jpg"
+      }
+    ],
+    "sourceReferences": [
+      "UNESCO World Heritage Centre, Taj Mahal (ID 252): https://whc.unesco.org/en/list/252/",
+      "UNESCO coordinates: N27 10 27.012, E78 2 31.992 (https://whc.unesco.org/en/list/252/maps/)"
+    ],
+    "isPublished": true,
+    "needsVerification": false
+  },
+  {
+    "id": "red-fort",
+    "title": "Red Fort",
+    "slug": "red-fort",
+    "description": "Mughal palace-fort of Shah Jahan's capital Shahjahanabad in Old Delhi, a UNESCO World Heritage Site since 2007.",
+    "history": "Shah Jahan moved his capital from Agra to Delhi and built the Red Fort as the palace of his new city, Shahjahanabad. Work began in the late 1630s and finished in 1648; sources differ on whether it started in 1638 or 1639. It was the main residence of the Mughal emperors until 1857, when the last Mughal emperor, Bahadur Shah II, became a symbol of the uprising against the British East India Company. The fort adjoins the older Salimgarh Fort, built by Islam Shah Suri in 1546, and UNESCO treats the two together as the Red Fort Complex.",
+    "culturalSignificance": "The fort is regarded as the peak of Mughal creativity under Shah Jahan. It has been a symbol of power through major turning points in Indian history, and the complex also reflects the later period of British military occupation.",
+    "architecture": "Named for its massive red sandstone walls, the fort blends Persian palace influences with Indian architectural traditions. Its design is attributed to Ustad Ahmad Lahori, who also worked on the Taj Mahal. A channel called the Nahr-i-Bahisht (Canal of Paradise) runs through the imperial pavilions. Aurangzeb later added the Moti Masjid.",
+    "stateId": "Delhi",
+    "districtId": "Central Delhi",
+    "categoryIds": [
+      "architecture-monuments"
+    ],
+    "coordinates": {
+      "latitude": 28.656,
+      "longitude": 77.241
+    },
+    "historicalPeriod": "Mughal (17th century)",
+    "images": [],
+    "sourceReferences": [
+      "UNESCO World Heritage Centre, Red Fort Complex (ID 231): https://whc.unesco.org/en/list/231/",
+      "UNESCO coordinates 28.656 / 77.241: https://whc.unesco.org/document/164613",
+      "Ministry of Culture, Indian Culture portal: https://www.indianculture.gov.in/node/2801044"
+    ],
+    "isPublished": true,
+    "needsVerification": false
+  },
+  {
+    "id": "mysore-palace",
+    "title": "Mysore Palace",
+    "slug": "mysore-palace",
+    "description": "Royal residence of the Wadiyar dynasty in Mysuru, also called Amba Vilas Palace, built between 1897 and 1912.",
+    "history": "Earlier palaces on this site were destroyed and rebuilt several times during the Wadiyar period. After the old palace burned down, the queen regent Kempananjammanni Devi, acting for the young Maharaja Krishnaraja Wadiyar IV, commissioned the British architect Henry Irwin to build a new one. Construction ran from 1897 to 1912 at a cost of roughly 42 lakh rupees (sources give slightly different figures). Changes continued afterwards, including a revised dome in 1932.",
+    "culturalSignificance": "The palace's history is closely tied to the Wadiyar dynasty, the royal family of the former kingdom of Mysore. It is widely reported as one of India's most visited monuments, and the complex includes a number of Hindu temples.",
+    "architecture": "Indo-Saracenic in style, blending Hindu, Muslim, Rajput and Gothic elements. It is a three-storey building of grey granite with deep pink marble domes, designed by Henry Irwin with E. W. Fritchley as consulting engineer.",
+    "stateId": "Karnataka",
+    "districtId": "Mysuru",
+    "categoryIds": [
+      "architecture-monuments"
+    ],
+    "coordinates": {
+      "latitude": 12.3039,
+      "longitude": 76.6547
+    },
+    "historicalPeriod": "Wadiyar era (present building 1897-1912)",
+    "images": [],
+    "sourceReferences": [
+      "Wikipedia, Mysore Palace (coordinates 12.3039, 76.6547): https://en.wikipedia.org/wiki/Mysore_Palace",
+      "Britannica, Mysore Palace: https://www.britannica.com/topic/Mysore-Palace",
+      "Deccan Herald, Has Amba Vilas Palace missed its centenary year?: https://www.deccanherald.com/content/205728/has-amba-vilas-palace-missed.html",
+      "Sahapedia, Mysore Palace: https://www.sahapedia.org/mysore-palace-history-freak-accidents-and-multiple-rebuilds"
+    ],
+    "isPublished": true,
+    "needsVerification": true
+  },
+  {
+    "id": "hampi",
+    "title": "Hampi",
+    "slug": "hampi",
+    "description": "Ruins of the Vijayanagara Empire's capital on the Tungabhadra river in Karnataka, a UNESCO World Heritage Site.",
+    "history": "Hampi lies within the ruins of Vijayanagara, the capital of the Vijayanagara Empire, traditionally said to have been founded by Harihara I and Bukka. The city reached its height under Krishna Deva Raya (1509-1530). Most surviving monuments date from the 14th to 16th centuries, with a smaller number from earlier periods.",
+    "culturalSignificance": "UNESCO inscribed the Group of Monuments at Hampi in 1986. It bears exceptional testimony to the vanished civilisation of the Vijayanagara kingdom, and temples such as Virupaksha, dedicated to a form of Shiva, remain places of worship.",
+    "architecture": "Temples, gateways, royal and civil structures spread across a boulder-strewn landscape of hills and valleys beside the Tungabhadra river, mostly in the Vijayanagara style.",
+    "stateId": "Karnataka",
+    "districtId": "Vijayanagara",
+    "categoryIds": [
+      "archaeological-sites"
+    ],
+    "coordinates": {
+      "latitude": 15.314,
+      "longitude": 76.472
+    },
+    "historicalPeriod": "Vijayanagara Empire (14th-16th century)",
+    "images": [],
+    "sourceReferences": [
+      "UNESCO World Heritage Centre, Group of Monuments at Hampi (ID 241): https://whc.unesco.org/en/list/241/",
+      "UNESCO coordinates 15.314 / 76.472: https://whc.unesco.org/document/163562",
+      "Ministry of Culture, Group of Monuments at Hampi: https://indiaculture.gov.in/node/1199",
+      "District: Vijayanagara per Wikipedia, Hampi (town): https://en.wikipedia.org/wiki/Hampi_(town) (older sources say Ballari)"
+    ],
+    "isPublished": true,
+    "needsVerification": false
+  },
+  {
+    "id": "konark-sun-temple",
+    "title": "Konark Sun Temple",
+    "slug": "konark-sun-temple",
+    "description": "13th-century Hindu temple to the sun god Surya, conceived as a giant stone chariot, near the Odisha coast. UNESCO World Heritage Site since 1984.",
+    "history": "The temple is attributed to King Narasingha Deva I of the Eastern Ganga dynasty and dates to about 1250 CE. It stands at Konark, roughly 35 km northeast of Puri. It fell out of use in the early 17th century and is now largely in ruins.",
+    "culturalSignificance": "Dedicated to Surya, the sun god, it remains an important pilgrimage site, and many Hindus gather there each year for the Chandrabhaga festival. UNESCO inscribed it in 1984.",
+    "architecture": "Built in the Kalinga style and conceived as a chariot with 12 wheels. The dance hall (natmandir) stands unroofed on a raised platform, and many sculptures from the temple are kept in the Sun Temple Museum run by the Archaeological Survey of India.",
+    "stateId": "Odisha",
+    "districtId": "Puri",
+    "categoryIds": [
+      "religious-spiritual",
+      "architecture-monuments"
+    ],
+    "coordinates": {
+      "latitude": 19.888,
+      "longitude": 86.095
+    },
+    "historicalPeriod": "Eastern Ganga dynasty (c. 1250 CE)",
+    "images": [],
+    "sourceReferences": [
+      "UNESCO World Heritage Centre, Sun Temple, Konarak (ID 246): https://whc.unesco.org/en/list/246",
+      "UNESCO coordinates 19.888 / 86.095: https://whc.unesco.org/document/164621",
+      "Wikipedia, Konark Sun Temple: https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+    ],
+    "isPublished": true,
+    "needsVerification": false
+  },
+  {
+    "id": "sanchi-stupa",
+    "title": "Sanchi Stupa",
+    "slug": "sanchi-stupa",
+    "description": "Hilltop complex of Buddhist stupas, temples and monasteries near Vidisha in Madhya Pradesh, a UNESCO World Heritage Site since 1989.",
+    "history": "The monuments at Sanchi were built over roughly fifteen centuries, from the Mauryan period in the 3rd century BCE, through the Gupta period in the 5th century CE, to around the 12th century CE. The hill is also linked in Sri Lankan Buddhist chronicles to Mahindra, the son of Emperor Ashoka. Around fifty monuments remain on the hill, including three stupas and several temples.",
+    "culturalSignificance": "UNESCO describes the group as unique in India for its age and quality, with an important concentration of early Indian Buddhist art. It is the best-preserved group of Buddhist monuments in India and remains an important place of Buddhist pilgrimage.",
+    "architecture": "Stupas, temples and monasteries stand on a flat-topped sandstone hill about 90 metres above the surrounding country, about 10 km from Vidisha and 46 km northeast of Bhopal. The stupas are known for their carved gateways, pillars and columns.",
+    "stateId": "Madhya Pradesh",
+    "districtId": "Raisen",
+    "categoryIds": [
+      "religious-spiritual",
+      "archaeological-sites"
+    ],
+    "coordinates": {
+      "latitude": 23.479,
+      "longitude": 77.74
+    },
+    "historicalPeriod": "Mauryan to 12th century CE (from the 3rd century BCE)",
+    "images": [],
+    "sourceReferences": [
+      "UNESCO World Heritage Centre, Buddhist Monuments at Sanchi (ID 524): https://whc.unesco.org/en/list/524/lother=ja",
+      "UNESCO coordinates 23.479 / 77.74 and Raisen district: https://whc.unesco.org/document/216877",
+      "Britannica, Sanchi: https://www.britannica.com/print/article/521759",
+      "Wikipedia, Sanchi: https://en.wikipedia.org/wiki/Sanchi"
+    ],
+    "isPublished": true,
+    "needsVerification": false
+  },
+  {
+    "id": "ajanta-caves",
+    "title": "Ajanta Caves",
+    "slug": "ajanta-caves",
+    "description": "About 30 rock-cut Buddhist cave monuments in Maharashtra, famed for their ancient paintings and sculpture. UNESCO World Heritage Site since 1983.",
+    "history": "The first Buddhist caves at Ajanta date from the 2nd and 1st centuries BCE. During the Gupta period, in the 5th and 6th centuries CE, more elaborately decorated caves were added. The caves are cut into a horseshoe-shaped escarpment about 76 metres high above the Waghora river.",
+    "culturalSignificance": "UNESCO recognises the paintings and sculptures of Ajanta as masterpieces of Buddhist religious art with considerable artistic influence. Inscriptions found at the site also give good information about the civilisation of the time.",
+    "architecture": "Around 30 rock-cut monasteries and shrine halls carved into the cliff, decorated with murals and sculpture that express emotion through gesture, pose and form.",
+    "stateId": "Maharashtra",
+    "districtId": "Chhatrapati Sambhajinagar",
+    "categoryIds": [
+      "archaeological-sites",
+      "religious-spiritual",
+      "art-crafts"
+    ],
+    "coordinates": {
+      "latitude": 20.55311,
+      "longitude": 75.70025
+    },
+    "historicalPeriod": "2nd century BCE to about 480 CE",
+    "images": [],
+    "sourceReferences": [
+      "UNESCO World Heritage Centre, Ajanta Caves (ID 242): https://whc.unesco.org/en/list/242/",
+      "UNESCO coordinates N20 33 11.2, E75 42 0.9: https://whc.unesco.org/en/list/242/maps/",
+      "District: formerly named Aurangabad, now Chhatrapati Sambhajinagar (Wikipedia, Ajanta Caves: https://en.wikipedia.org/wiki/Ajanta_Caves)",
+      "Worldhistory.org, Ajanta Caves: https://www.worldhistory.org/audioplayer/en/2-849/"
+    ],
+    "isPublished": true,
+    "needsVerification": false
+  },
+  {
+    "id": "qutub-minar",
+    "title": "Qutub Minar",
+    "slug": "qutub-minar",
+    "description": "72.5-metre red sandstone victory tower and surrounding monuments at Mehrauli, Delhi. UNESCO World Heritage Site since 1993.",
+    "history": "After Qutb-ud-din Aibak conquered Delhi in 1193 and founded the Delhi Sultanate's rule there, the Qutb complex was begun. He started building the first storey of the minar in 1199, and the Quwwat-ul-Islam Mosque beside it was built in the same year, making it the earliest surviving mosque built by the Delhi Sultans. The tower was raised in the early 13th century and the complex was extended over the following centuries.",
+    "culturalSignificance": "UNESCO inscribed Qutb Minar and its Monuments in 1993. The complex stands on the site of Lal Kot, Delhi's oldest fortified city, founded by the Tomar Rajputs. The Quwwat-ul-Islam Mosque was built with materials reused from about 20 older temples, and the Qutb Minar later inspired other minarets.",
+    "architecture": "A tapering minaret of red sandstone, 72.5 metres high, with 379 steps. Nearby are the Alai Darwaza gateway of 1311, regarded as a masterpiece of Indo-Muslim art, the Quwwat-ul-Islam Mosque, tombs, and the Iron Pillar.",
+    "stateId": "Delhi",
+    "districtId": "South Delhi",
+    "categoryIds": [
+      "architecture-monuments",
+      "archaeological-sites"
+    ],
+    "coordinates": {
+      "latitude": 28.52583,
+      "longitude": 77.18528
+    },
+    "historicalPeriod": "Delhi Sultanate (from 1199)",
+    "images": [],
+    "sourceReferences": [
+      "UNESCO World Heritage Centre, Qutb Minar and its Monuments, Delhi (ID 233): https://whc.unesco.org/en/list/233/",
+      "UNESCO coordinates N28 31 32.988, E77 11 7.008: https://whc.unesco.org/en/list/233/maps/",
+      "Archaeological Survey of India / National Monuments Authority listing (Mehrauli, South Delhi): https://www.nma.gov.in/WriteReadData/RTF1984/1682685196.pdf",
+      "Wikipedia, Qutb Minar: https://en.wikipedia.org/wiki/Qutb_Minar",
+      "Note: Delhi's district boundaries have been reorganised in recent years, so confirm the current district name with the Delhi government."
+    ],
+    "isPublished": true,
+    "needsVerification": false
+  },
+  {
+    "id": "mahabalipuram",
+    "title": "Mahabalipuram",
+    "slug": "mahabalipuram",
+    "description": "Group of 7th- and 8th-century rock-cut and structural monuments of the Pallava dynasty on Tamil Nadu's Coromandel Coast, a UNESCO World Heritage Site since 1984.",
+    "history": "The monuments were created by the Pallava dynasty, which ruled this region between the 6th and 9th centuries CE, at their port town. Most of the surviving works date from the 7th and 8th centuries. The town is also called Mamallapuram, and historians link the name to the Pallava king Mamalla.",
+    "culturalSignificance": "UNESCO notes that the group occupies a distinct position in classical Indian architecture. The Pallava builders departed from earlier practice in Tamil Nadu by working in stone, producing mandapas, rathas, rock reliefs, temples and excavated remains.",
+    "architecture": "Includes cave temples, monolithic rock-cut rathas, open-air rock reliefs such as the Descent of the Ganges, and the Shore Temple, which carries many sculptures glorifying the god Shiva. The town lies on the Bay of Bengal about 60 km south of Chennai.",
+    "stateId": "Tamil Nadu",
+    "districtId": "Chengalpattu",
+    "categoryIds": [
+      "architecture-monuments",
+      "archaeological-sites",
+      "religious-spiritual"
+    ],
+    "coordinates": {
+      "latitude": 12.618,
+      "longitude": 80.199
+    },
+    "historicalPeriod": "Pallava dynasty (7th-8th century CE)",
+    "images": [],
+    "sourceReferences": [
+      "UNESCO World Heritage Centre, Group of Monuments at Mahabalipuram (ID 249): https://whc.unesco.org/en/list/249/",
+      "UNESCO coordinates for the main complex, 12.618 / 80.199: https://whc.unesco.org/document/216405",
+      "Wikipedia, Mamallapuram (district Chengalpattu): https://en.wikipedia.org/wiki/Mamallapuram",
+      "Note: this is a serial property made up of several parts; the coordinate is for the main complex."
+    ],
+    "isPublished": true,
+    "needsVerification": false
+  },
+  {
+    "id": "amer-fort",
+    "title": "Amer Fort",
+    "slug": "amer-fort",
+    "description": "Hilltop Rajput fort-palace at Amer, about 11 km from Jaipur, overlooking Maota Lake. Part of the UNESCO-listed Hill Forts of Rajasthan (2013).",
+    "history": "Amer Fort was built from 1592 by Raja Man Singh I of the Kachhwaha dynasty and later expanded by Jai Singh I. Successive rulers made improvements over about 150 years, until the Kachhwahas moved their capital to Jaipur under Sawai Jai Singh II in 1727. It served as a palace and military stronghold of the rulers of Amer.",
+    "culturalSignificance": "UNESCO inscribed it in 2013 as one of six hill forts of Rajasthan, chosen to highlight the culture and architecture of hilltop Rajput forts. It is the principal tourist attraction of the Jaipur area. A temple to Shila Devi stands near the Ganesh Gate.",
+    "architecture": "Built of red sandstone and marble in a Rajput style, on a forested hill above Maota Lake, the lake that supplies water to the palace. It has large ramparts, a series of gates and cobbled paths, and decorated courtyards and pavilions.",
+    "stateId": "Rajasthan",
+    "districtId": "Jaipur",
+    "categoryIds": [
+      "architecture-monuments",
+      "historical-places"
+    ],
+    "coordinates": {
+      "latitude": 26.9859,
+      "longitude": 75.8507
+    },
+    "historicalPeriod": "Kachhwaha rule (from 1592)",
+    "images": [],
+    "sourceReferences": [
+      "UNESCO World Heritage Centre, Hill Forts of Rajasthan (ID 247rev): https://whc.unesco.org/en/list/247/",
+      "Wikipedia, Amer Fort (coordinates 26.9859, 75.8507): https://en.wikipedia.org/wiki/Amer_Fort",
+      "Wikipedia, Hill Forts of Rajasthan: https://en.wikipedia.org/wiki/Hill_Forts_of_Rajasthan",
+      "Maps of India, Hill Forts of Rajasthan: https://www.mapsofindia.com/tourism/hill-forts-of-rajasthan.html",
+      "Note: UNESCO's coordinate table lists Amer Fort among the six forts, but I could not read its row, so this coordinate needs checking."
+    ],
+    "isPublished": true,
+    "needsVerification": true
+  },
+  {
+    "id": "basilica-of-bom-jesus",
+    "title": "Basilica of Bom Jesus",
+    "slug": "basilica-of-bom-jesus",
+    "description": "Jesuit church in Old Goa that holds the tomb of St Francis Xavier, part of the UNESCO-listed Churches and Convents of Goa (1986).",
+    "history": "The basilica was begun in 1594 and consecrated in 1605. It was designed by the Goan engineer Julius Simon and the Portuguese Jesuit Domingos Fernandes. It is the main Jesuit monument that survived in Old Goa, the former capital of the Portuguese Indies, which lost its capital status after the capital moved to Panjim in 1759.",
+    "culturalSignificance": "UNESCO says the Churches and Convents of Goa illustrate the evangelisation of Asia, and that Goa preserves the tomb of Saint Francis Xavier at the Church of Bom Jesus. It is a major pilgrimage site, and in 2009 it was ranked among the Seven Wonders of Portuguese Origin in the World.",
+    "architecture": "A Baroque church, widely regarded as one of the best examples of Baroque architecture in India. It follows the model of Portuguese Jesuit churches, with a gilded altarpiece in the chancel and a later altarpiece dedicated to the Infant Jesus.",
+    "stateId": "Goa",
+    "districtId": "North Goa",
+    "categoryIds": [
+      "religious-spiritual",
+      "architecture-monuments"
+    ],
+    "coordinates": {
+      "latitude": 15.502,
+      "longitude": 73.912
+    },
+    "historicalPeriod": "Portuguese Goa (1594-1605)",
+    "images": [],
+    "sourceReferences": [
+      "UNESCO World Heritage Centre, Churches and Convents of Goa (ID 234): https://whc.unesco.org/en/list/234",
+      "UNESCO coordinates for the whole group, 15.502 / 73.912: https://whc.unesco.org/document/164616",
+      "Wikipedia, Churches and convents of Goa: https://en.wikipedia.org/wiki/Churches_and_convents_of_Goa",
+      "Wikipedia, Old Goa (district North Goa): https://en.wikipedia.org/wiki/Old_Goa",
+      "Note: the coordinate is for the whole UNESCO group of churches, not the Basilica's own entrance, so it needs checking."
+    ],
+    "isPublished": true,
+    "needsVerification": true
+  },
+  {
+    "id": "gateway-of-india",
+    "title": "Gateway of India",
+    "slug": "gateway-of-india",
+    "description": "Basalt triumphal arch on the Mumbai waterfront at Apollo Bunder, completed in 1924 to mark the 1911 visit of King George V and Queen Mary.",
+    "history": "The Gateway commemorates the arrival of King George V and Queen Mary at Apollo Bunder in December 1911. Its foundation stone was laid on 31 March 1913 (some sources give 1911), and architect George Wittet's final design was sanctioned in August 1914. It was completed in 1924 and opened on 4 December 1924 by the Viceroy, the Earl of Reading. The last British troops left India through it in February 1948.",
+    "culturalSignificance": "It became a ceremonial entrance to India for viceroys and governors of Bombay, and a symbol of the end of British rule after the 1948 departure of the last troops. Today it is regarded as the unofficial icon of Mumbai.",
+    "architecture": "A 26-metre triumphal arch of yellow basalt and concrete in the Indo-Saracenic style, drawing on 16th-century Gujarati architecture. Because funds ran out, the planned approach road was never built, so the arch stands at an angle to the road.",
+    "stateId": "Maharashtra",
+    "districtId": "Mumbai City",
+    "categoryIds": [
+      "architecture-monuments",
+      "historical-places"
+    ],
+    "coordinates": {
+      "latitude": 18.9219,
+      "longitude": 72.8346
+    },
+    "historicalPeriod": "British India (1913-1924)",
+    "images": [],
+    "sourceReferences": [
+      "Wikipedia, Gateway of India (coordinates 18.9219, 72.8346): https://en.wikipedia.org/wiki/Gateway_of_India",
+      "Mumbai City district website, Gateway of India: https://mumbaicity.gov.in/tourist-place/gateway-of-india/",
+      "Bombay architecture archive (TIFR), The Gateway of India: https://theory.tifr.res.in/bombay/architecture/building/gateway",
+      "Victorian Web, Gateway of India: https://victorianweb.org/victorian/art/architecture/wittet/1.html",
+      "Coordinates cross-checked with Sygic travel listing (18 55 19.066 N, 72 50 4.422 E)."
+    ],
+    "isPublished": true,
+    "needsVerification": false
+  },
+  {
+    "id": "charminar",
+    "title": "Charminar",
+    "slug": "charminar",
+    "description": "Four-minaret monument and mosque in the Old City of Hyderabad, built in 1591 and now a symbol of Hyderabad.",
+    "history": "Muhammad Quli Qutb Shah, the fifth ruler of the Qutb Shahi dynasty, built the Charminar in 1591 after shifting his capital from Golconda to the newly founded city of Hyderabad. Sources differ on details: some say it was completed in 1592, and others give 1589 or 1594. A popular legend links it to the end of a plague, but historians debate this.",
+    "culturalSignificance": "It is a symbol of Hyderabad and appears in the emblem of Telangana. The Archaeological Survey of India lists it as an archaeological and architectural treasure, and it has been added to UNESCO's tentative list. It stands near Laad Bazaar and the Makkah Masjid.",
+    "architecture": "Indo-Islamic architecture, about 56 metres high, with four ornate minarets attached to four grand arches (the name means 'four minarets'). A mosque has stood on its top floor for more than 425 years. The architect is sometimes named as Mir Momin Astarabadi, though this is debated.",
+    "stateId": "Telangana",
+    "districtId": "Hyderabad",
+    "categoryIds": [
+      "architecture-monuments",
+      "historical-places"
+    ],
+    "coordinates": {
+      "latitude": 17.36167,
+      "longitude": 78.47472
+    },
+    "historicalPeriod": "Qutb Shahi dynasty (1591)",
+    "images": [],
+    "sourceReferences": [
+      "Wikipedia, Charminar (coordinates 17 21 42 N, 78 28 29 E; district Hyderabad): https://en.wikipedia.org/wiki/Charminar",
+      "Britannica, Charminar: https://www.britannica.com/topic/Charminar",
+      "Telangana Tourism / HITEX feature on Charminar: https://www.hitex.co.in/features/charminar-the-arc-de-triomphe-of-the-east.html",
+      "Note: coordinates come from a single source and need checking."
+    ],
+    "isPublished": true,
+    "needsVerification": true
+  },
+  {
+    "id": "golden-temple",
+    "title": "Golden Temple (Harmandir Sahib)",
+    "slug": "golden-temple",
+    "description": "The holiest shrine of Sikhism, set in a sacred pool in Amritsar, Punjab, also known as Sri Harmandir Sahib or Darbar Sahib.",
+    "history": "The sacred pool was excavated by the fourth Sikh Guru, Guru Ram Das, in 1577. Construction of the temple began in December 1581 under Guru Arjan (some sources give 1585), and on 16 August 1604 Guru Arjan placed the Adi Granth in the shrine and appointed Baba Buddha as its first granthi. The gurdwara was repeatedly rebuilt after later destruction.",
+    "culturalSignificance": "Sikhs regard it as their holiest place, because the Guru Granth Sahib is installed there. The word Harmandir means 'House of God', and the city of Amritsar takes its name from the sacred pool. Many other gurdwaras are called Harmandir Sahib, but the one in Amritsar is the most revered.",
+    "architecture": "Sikh architecture. The shrine stands on an island in the centre of the pool, reached by a causeway. Guru Arjan had it built at a lower level so that everyone must step down to enter, a symbol of humility.",
+    "stateId": "Punjab",
+    "districtId": "Amritsar",
+    "categoryIds": [
+      "religious-spiritual",
+      "architecture-monuments"
+    ],
+    "coordinates": {
+      "latitude": 31.62,
+      "longitude": 74.8765
+    },
+    "historicalPeriod": "Sikh Gurus (1577-1604)",
+    "images": [],
+    "sourceReferences": [
+      "Wikipedia, Golden Temple (coordinates 31 37 12 N, 74 52 35 E): https://en.wikipedia.org/wiki/Golden_Temple",
+      "Britannica, Golden Temple: https://www.britannica.com/topic/Golden-Temple",
+      "PBS, The Story of India: https://www.pbs.org/thestoryofindia/gallery/photos/18.html",
+      "The Tribune, First Parkash Gurpurb: https://www.tribuneindia.com/news/amritsar/first-parkash-gurpurb-celebrating-guru-granth-sahibs-installation-in-amritsar/",
+      "Coordinates cross-checked with Sygic travel listing (31 37 11.896 N, 74 52 35.528 E)."
+    ],
+    "isPublished": true,
+    "needsVerification": false
+  },
+  {
+    "id": "victoria-memorial",
+    "title": "Victoria Memorial",
+    "slug": "victoria-memorial",
+    "description": "White marble memorial and museum on the Maidan in Kolkata, built between 1906 and 1921 in honour of Queen Victoria.",
+    "history": "Viceroy Lord Curzon proposed the memorial in January 1901, soon after Queen Victoria's death. The Prince of Wales (later George V) laid the foundation stone on 4 January 1906, and work on the superstructure began around 1910. It was completed and formally opened in December 1921 (28 December according to Britannica) by the Prince of Wales, the future Edward VIII.",
+    "culturalSignificance": "Today it serves as a museum and a major tourist attraction, with a collection reported at about 50,000 items. Lord Curzon planned it as a history museum, and additions were made after 1947.",
+    "architecture": "Designed by William Emerson, with Vincent Esch, in the Indo-Saracenic style. The design mixes British and Mughal elements with Venetian, Egyptian and Deccani influences.",
+    "stateId": "West Bengal",
+    "districtId": "Kolkata",
+    "categoryIds": [
+      "museums",
+      "historical-places",
+      "architecture-monuments"
+    ],
+    "coordinates": {
+      "latitude": 22.5449,
+      "longitude": 88.3425
+    },
+    "historicalPeriod": "British India (1906-1921)",
+    "images": [],
+    "sourceReferences": [
+      "Wikipedia, Victoria Memorial, Kolkata (coordinates 22.5449, 88.3425): https://en.wikipedia.org/wiki/Victoria_Memorial,_Kolkata",
+      "Britannica, Victoria Memorial: https://britannica.com/place/Victoria-Memorial-Kolkata",
+      "Banglapedia, Victoria Memorial: https://en.banglapedia.org/index.php/Victoria_Memorial",
+      "Note: coordinates come from a single source and need checking."
+    ],
+    "isPublished": true,
+    "needsVerification": true
+  }
+]

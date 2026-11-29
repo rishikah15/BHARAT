@@ -1,0 +1,9 @@
+{
+  "cleanUrls": false,
+  "directoryListing": false,
+  "rewrites": [
+    { "source": "/serviceAccountKey.json", "destination": "/index.html" },
+    { "source": "/.env", "destination": "/index.html" },
+    { "source": "/", "destination": "/index.html" }
+  ]
+}

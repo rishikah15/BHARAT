@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore Heritage – BHARAT</title>
+<meta name="description" content="Browse India's heritage destinations by name and state.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="nav"><a class="brand" href="index.html">BHARAT</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="explore.html">Explore</a><a href="map.html">Map</a><a href="account.html">Account</a></nav>
+</header>
+<main class="wrap">
+  <h1>Explore heritage</h1>
+  <div class="filters">
+    <div><label for="search">Search</label><input id="search" type="search" placeholder="Monument, state or district"></div>
+    <div><label for="state">State or territory</label><select id="state"></select></div>
+    <div><label for="district">District</label><select id="district" disabled><option value="">Choose a state first</option></select></div>
+    <div><label for="category">Category</label><select id="category"></select></div>
+    <div><label for="sort">Sort by</label><select id="sort"><option value="title">Name</option><option value="state">State</option></select></div>
+  </div>
+  <p id="status" role="status" aria-live="polite"></p>
+  <div id="grid" class="grid"></div>
+  <p><button id="more" class="btn" hidden>Show more</button></p>
+</main>
+<footer>© BHARAT Heritage Portal</footer>
+<script type="module" src="js/explore.js"></script>
+</body>
+</html>
