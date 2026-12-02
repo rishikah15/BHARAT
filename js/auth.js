@@ -1,9 +1,12 @@
 import { isConfigured } from "./firebase.js";
 import { getApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, sendPasswordResetEmail,
+import { getAuth, connectAuthEmulator, signInWithEmailAndPassword, createUserWithEmailAndPassword, sendPasswordResetEmail,
   deleteUser, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 
 const auth = isConfigured ? getAuth(getApp()) : null;
+if (auth && ["localhost", "127.0.0.1"].includes(location.hostname)) {
+  connectAuthEmulator(auth, "http://127.0.0.1:9099", { disableWarnings: true });
+}
 
 export const authAvailable = !!auth;
 export const signIn = (email, password) => signInWithEmailAndPassword(auth, email, password);
@@ -32,3 +35,4 @@ export function watchAdmin(cb) {
     cb(token.claims.admin === true ? { status: "admin", email: user.email } : { status: "notAdmin", email: user.email });
   });
 }
+
