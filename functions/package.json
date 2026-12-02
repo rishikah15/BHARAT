@@ -1,0 +1,11 @@
+{
+  "name": "bharat-chat-function",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "20" },
+  "main": "index.js",
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "firebase-functions": "^6.4.0"
+  }
+}
