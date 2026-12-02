@@ -1,21 +1,20 @@
 {
   "hosting": {
     "public": ".",
-    "ignore": [
-      "firebase.json",
-      "**/.*",
-      "**/node_modules/**",
-      "serviceAccountKey.json",
-      "**/serviceAccountKey*.json",
-      "scripts/**",
-      "data/**",
-      "*.rules",
-      "firestore.indexes.json",
-      "package.json",
-      "package-lock.json",
-      "README.md",
-      "serve.json",
-      ".env*"
-    ]
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "functions/**", "serviceAccountKey.json", "**/serviceAccountKey*.json", "scripts/**", "data/**", "*.rules", "firestore.indexes.json", "package.json", "package-lock.json", "README.md", "serve.json", ".env*"],
+    "rewrites": [{ "source": "/api/chat", "function": { "functionId": "chat", "region": "asia-east1" } }]
+  },
+  "functions": {
+    "source": "functions",
+    "runtime": "nodejs20",
+    "ignore": ["node_modules", ".git", "firebase-debug.log", "firebase-debug.*.log", "*.local", ".env*"]
+  },
+  "firestore": { "rules": "firestore.rules" },
+  "emulators": {
+    "auth": { "port": 9099 },
+    "functions": { "port": 5001 },
+    "firestore": { "port": 8080 },
+    "hosting": { "port": 5000 },
+    "ui": { "enabled": false }
   }
 }
