@@ -31,7 +31,6 @@ const suggestions = make('div', 'bh-chat-suggestions');
 const form = make('form', 'bh-chat-form');
 const input = make('textarea', 'bh-chat-input');
 input.rows = 1;
-input.maxLength = 1000;
 input.placeholder = 'Ask about India’s heritage…';
 input.setAttribute('aria-label', 'Your message');
 const send = make('button', 'bh-chat-send', 'Send');
@@ -92,7 +91,7 @@ form.addEventListener('submit', async event => {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        messages: history.slice(-10).map(({ role, text }) => ({ role, text: text.slice(0, 1000) }))
+        messages: history.slice(-10).map(({ role, text }) => ({ role, text }))
       })
     });
     const data = await response.json();
