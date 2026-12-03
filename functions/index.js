@@ -65,8 +65,8 @@ export const chat = onRequest({
   }
   const contents = [];
   for (const message of messages) {
-    if (!message || !['user', 'assistant'].includes(message.role) || typeof message.text !== 'string' || !message.text.trim() || message.text.length > 1000) {
-      return res.status(400).json({ error: 'Messages must be text up to 1,000 characters.' });
+    if (!message || !['user', 'assistant'].includes(message.role) || typeof message.text !== 'string' || !message.text.trim()) {
+      return res.status(400).json({ error: 'Messages must contain text.' });
     }
     contents.push({ role: message.role === 'assistant' ? 'model' : 'user', parts: [{ text: message.text.trim() }] });
   }
